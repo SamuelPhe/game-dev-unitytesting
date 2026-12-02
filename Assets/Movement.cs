@@ -16,11 +16,11 @@ public class Movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        h = Input.GetAxisRow("Horizontal");
+        h = Input.GetAxisRaw("Horizontal");
     }
 
     private void FixedUpdate()
     {
-        rigid.velocity = new Vector2(speed * h, rigid.velocity.y);
+        rigid.linearVelocity = new Vector2(speed * h, rigid.linearVelocity.y);
     }
 }
